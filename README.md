@@ -1,7 +1,5 @@
 # Film Bot Telegram
 
-[Документация на русском](README.ru.md)
-
 ## Introduction
 This project is a Telegram bot designed to assist users in discovering and managing their film watching experience. It provides users with film recommendations, information about films, and allows users to track their watched films.
 
